@@ -1,0 +1,14 @@
+# Application secrets
+backend/src/main/resources/application.yml
+backend/src/main/resources/application-*.yml
+
+# Build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store

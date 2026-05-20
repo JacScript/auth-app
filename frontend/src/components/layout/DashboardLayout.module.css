@@ -1,0 +1,79 @@
+.root { display: flex; flex-direction: column; min-height: 100vh; }
+
+.nav {
+  height: 56px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navBrand { display: flex; align-items: center; gap: 10px; }
+
+.brandIcon {
+  width: 28px; height: 28px;
+  background: var(--accent);
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  color: #0c0c0f;
+}
+.brandIcon svg { width: 14px; height: 14px; }
+.adminIcon { background: var(--admin); }
+
+.brandName { font-family: var(--font-mono); font-size: 13px; font-weight: 500; }
+
+.navLinks { display: flex; align-items: center; gap: 4px; }
+
+.navLink {
+  font-size: 13.5px;
+  color: var(--muted);
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+.navLink:hover { color: var(--text); background: var(--surface2); }
+.activeLink { color: var(--text) !important; border-color: var(--border2) !important; }
+
+.navRight { display: flex; align-items: center; gap: 12px; }
+
+.roleBadge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+}
+.adminBadge {
+  background: var(--admin-dim);
+  color: var(--admin);
+  border: 1px solid rgba(240,110,78,0.25);
+}
+.userBadge {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border: 1px solid rgba(200,240,78,0.25);
+}
+
+.navUser { font-size: 13px; color: var(--muted); }
+
+.logoutBtn {
+  height: 32px;
+  padding: 0 14px;
+  background: transparent;
+  border: 1px solid var(--border2);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 12.5px;
+  transition: all 0.2s;
+}
+.logoutBtn:hover { border-color: var(--error); color: var(--error); }
+.logoutBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.main { flex: 1; padding: 2rem; max-width: 1100px; width: 100%; margin: 0 auto; }

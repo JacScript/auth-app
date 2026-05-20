@@ -1,0 +1,93 @@
+.hero { margin-bottom: 2rem; }
+
+.hello {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.hello em { font-style: italic; color: var(--admin); }
+.helloSub { font-size: 14px; color: var(--muted); }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.25rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+.statCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+}
+.green::before  { background: var(--accent); }
+.orange::before { background: var(--admin); }
+.blue::before   { background: #5e8aff; }
+.purple::before { background: #b06ef0; }
+
+.statLabel { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+.statValue { font-family: var(--font-display); font-size: 30px; color: var(--text); line-height: 1; }
+.statDelta { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.up { color: var(--accent); }
+
+.section { margin-bottom: 2rem; }
+.sectionTitle {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.table th {
+  text-align: left;
+  padding: 12px 16px;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid var(--border);
+}
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.muted { color: var(--muted); }
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+.adminBadge { background: var(--admin-dim); color: var(--admin); }
+.userBadge  { background: var(--accent-dim); color: var(--accent); }
